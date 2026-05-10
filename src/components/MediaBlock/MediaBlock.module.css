@@ -1,0 +1,23 @@
+.imageWrap {
+  width: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.image {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  max-height: 360px;
+}
+
+.caption {
+  display: block;
+  margin-top: 0.625rem;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  line-height: 1.5;
+}

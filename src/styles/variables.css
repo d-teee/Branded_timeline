@@ -1,0 +1,22 @@
+/* Fallback CSS custom properties — overridden at runtime by ThemeProvider */
+:root {
+  --color-primary:      #1A1A2E;
+  --color-secondary:    #16213E;
+  --color-accent:       #E94560;
+  --color-background:   #0F3460;
+  --color-text:         #EAEAEA;
+  --color-text-muted:   #9E9E9E;
+  --color-nav-bg:       rgba(15, 52, 96, 0.95);
+  --color-hero-overlay: rgba(0, 0, 0, 0.5);
+
+  --font-heading: "Playfair Display";
+  --font-body:    "Inter";
+
+  --nav-height: 60px;
+  --timeline-spine-width: 2px;
+  --timeline-dot-size: 16px;
+  --entry-max-width: 560px;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+}
